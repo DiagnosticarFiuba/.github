@@ -4,12 +4,6 @@ Sistema de diagnóstico asistido de enfermedades genéticas poco frecuentes basa
 
 Trabajo Profesional de Ingeniería en Informática, Facultad de Ingeniería de la Universidad de Buenos Aires: «Diagnóstico de Enfermedades Genéticas Poco Frecuentes mediante Deep Learning». Defendido el 10/12/2026.
 
-## Demo
-
-Un caso publicado de síndrome de Sotos (Becerra Páez y otros, Archivos Argentinos de Pediatría, 2026) cargado en la plataforma: la extracción de síntomas desde el relato clínico, la lista de genes con NSD1 en primer lugar, las preguntas para afinarla y el resumen para llevar a la consulta.
-
-https://github.com/user-attachments/assets/cc381855-27fd-4f49-a3be-6ca493b336ad
-
 ## Integrantes
 
 - Mateo Alvarez ([MateAlv](https://github.com/MateAlv))
